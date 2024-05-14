@@ -7,5 +7,6 @@ Here are some of our open source projects:
 
 - [laravel-extras](https://github.com/teners-net/laravel-extras)
 - [laravel-laravel-link-preview](https://github.com/teners-net/laravel-link-preview)
+- [laravel-laravel-key-case](https://github.com/teners-net/laravel-key-case)
 
 You can also sponsor our open source work [via GitHub Sponsors](https://github.com/sponsors/teners-net).
